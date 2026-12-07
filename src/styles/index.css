@@ -1,0 +1,56 @@
+@import "tailwindcss";
+@import "./tokens.css";
+
+@theme {
+  --color-brand-blush: #D6A2A2;
+  --color-brand-rose: #C98287;
+  --color-brand-deep-rose: #A85F68;
+  --color-brand-ivory: #F3EEE8;
+  --color-brand-warm-white: #FAF7F3;
+  --color-brand-taupe: #B99A88;
+  --color-brand-cocoa: #65483F;
+  --color-brand-ink: #292321;
+  --color-brand-muted: #786E69;
+  --color-brand-border: #E6DCD5;
+  --color-pink-soft: #E8C8C9;
+  --color-pink-pale: #F5E4E3;
+  --color-cream: #F7F0E7;
+  --color-sand: #DCC9B8;
+  --color-gold-muted: #B99A65;
+  --color-sage-muted: #AEB7A0;
+  --color-success: #47745B;
+  --color-warning: #9A641F;
+  --color-error: #A33D42;
+
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: var(--brand-ink);
+    background-color: var(--brand-ivory);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, .font-display {
+    font-family: var(--font-display);
+  }
+
+  /* Accessible visible keyboard focus */
+  *:focus-visible {
+    outline: 2px solid var(--brand-deep-rose);
+    outline-offset: 2px;
+  }
+}
+
+/* Respect reduced motion preferences (DESIGN.md Section 15.3) */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

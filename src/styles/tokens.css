@@ -1,0 +1,39 @@
+/* ============================================================================
+ * Butter & Bloom Design Tokens (Mapped directly from ref/DESIGN.md)
+ * ============================================================================ */
+
+:root {
+  /* Core Brand Palette */
+  --brand-blush: #D6A2A2;
+  --brand-rose: #C98287;
+  --brand-deep-rose: #A85F68;
+  --brand-ivory: #F3EEE8;
+  --brand-warm-white: #FAF7F3;
+  --brand-taupe: #B99A88;
+  --brand-cocoa: #65483F;
+  --brand-ink: #292321;
+  --brand-muted: #786E69;
+  --brand-border: #E6DCD5;
+
+  /* Extended Palette */
+  --pink-soft: #E8C8C9;
+  --pink-pale: #F5E4E3;
+  --cream: #F7F0E7;
+  --sand: #DCC9B8;
+  --gold-muted: #B99A65;
+  --sage-muted: #AEB7A0;
+  --color-success: #47745B;
+  --color-warning: #9A641F;
+  --color-error: #A33D42;
+
+  /* Typography */
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Elevation & Radii */
+  --shadow-card-hover: 0 8px 24px rgba(63, 42, 38, 0.08);
+  --shadow-overlay: 0 12px 36px rgba(63, 42, 38, 0.14);
+  --radius-control: 8px;
+  --radius-card: 12px;
+  --radius-panel: 16px;
+}
